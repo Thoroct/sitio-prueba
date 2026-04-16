@@ -1,0 +1,148 @@
+html, body, figure{
+background-color: #11223E;
+font-family: Arial, "Helvetica Neue", Helvetica, sans-serif;
+margin: 0;
+padding: 0;
+}
+
+#imgdeco{
+display: block;
+}
+
+#imagenEmpresa {
+    width: 600px;
+    height: auto; 
+    display: block;
+    margin: 20px auto;
+}
+
+html header{
+padding: 0;
+margin: 0;
+width: 100%;
+height: 150px;
+background-color: #1A1822;
+}
+
+#imagencartwarsLogo{
+float: left;
+}
+
+header div nav a{
+text-decoration: none;
+font-size: 50px;
+text-align: center;
+width: 1000px;
+height: 100%;
+padding-top: 50px;
+clear: both;
+}
+
+header, nav, ul, li, a{
+text-decoration: none;
+float: left;
+font-size: 25px;
+list-style: none;
+height: 100%;
+}
+
+header div nav a:hover{
+    background-color: #C04E28;
+    color: #1A1822;
+}
+
+ul li a:hover{
+    background-color: #C04E28;
+    color: #1A1822;
+}
+
+li{
+    margin-right: 20px;
+}
+
+#imgdeco {
+    width: 100%;
+    height: 200px;
+    display: block;
+}
+
+#cuadro{
+    align-items: center;
+    margin-top: 100px;
+    margin-left: 500px;
+    margin-bottom: 100px;
+    margin-right: 200px;  
+}
+
+#cuadro img{
+    float: left;
+    width: 250px;
+    height: 400px;
+}
+
+#cuadro table{
+    color: white;
+    font-size: 20px;
+    width: 500px;
+    height: 400px;}
+    
+footer {
+    position: fixed;
+    bottom: 0;
+    width: 100%;
+    height: 70px;
+    text-align: center;
+    background-color: #330F5C;
+    font-size: 20px;
+    padding-top: 10px;
+    color: aliceblue;
+}
+
+.controles{
+    background-color: #330F5C;
+    font-size: 20px;
+    display: block;
+    margin: 20px auto;
+    resize: none;
+    border-radius: 15px;
+    width: 250px;
+    height: 70px;
+}
+
+.controles:hover{
+    background-color: #C04E28;
+    color: black;
+}
+
+.Galeria{
+    color: black;
+    align-items: center;
+    resize: none;
+    text-align: center;
+}
+.caja {
+    width: 250px;
+    height: 380px;
+    background-color: #330F5C;
+    text-align: center;
+    border-radius: 10px;
+    padding: 10px;
+    color: white;
+
+    display: inline-block;
+    margin: 10px; 
+    vertical-align: top;
+}
+
+.caja img {
+    width: 200px;
+    height: 150px;
+}
+
+
+.caja textarea {
+        width: 200px;
+        height: 40px;
+        resize: none;
+
+}
